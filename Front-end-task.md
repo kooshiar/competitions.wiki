@@ -3,6 +3,7 @@ http://xoosha.com/ws/1/test.php?offset=200
 
 
 Extra work:
+* Lazy loading
 
 Feature suggestions:
 
